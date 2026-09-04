@@ -323,7 +323,7 @@ WildItemUncommon = POISONBARB
 #-------------------------------
 [BRUCEBrown]
 Name = Bruce Brown
-Types = Normal
+Types = NORMAL
 BaseStats = 40,80,100,20,30,30
 GenderRatio = Female50Percent
 GrowthRate = Parabolic
@@ -396,7 +396,7 @@ Shape = Quadruped
 Habitat = Grassland
 Category = DeMar DeRozan
 Pokedex = This Hooper is great, but seems to have been better off in another era. Has Toronto in his blood, despite being from straight out of Compton.
-Evolutins = MODERNDAYMJ,Level,45,MODERNDAYMJ,Item,KINGSROCK
+Evolutions = MODERNDAYMJ,Level,45,MODERNDAYMJ,Item,KINGSROCK
 #-------------------------------
 [MODERNDAYMJ]
 Name = Modern Day Michael Jordan
@@ -448,7 +448,7 @@ Category = Patrick Beverley
 Pokedex = A small Hooper with heart. Comparable to mosquitos or chihuahuas - nonetheless, great defender.
 WildItemUncommon = SMOKEBALL
 Evolutions = PLAYINPatBev,Level,32
--------------------------------
+#-------------------------------
 [PLAYINPatBev]
 Name = Play-In Pat Bev
 Types = POISON, NORMAL

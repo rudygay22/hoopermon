@@ -7,5 +7,5 @@ Pokemon = AJDybantsa,10
 [LEADER_Brock,Jazz Leader Karl Malone]
 LoseText = Woah. I guess you delivered... and I know all about that as the "Postman". 
 Pokemon = JUSUFNurkic,12
-Pokemon = LAURIMarkannen,12
+Pokemon = LAURIMarkkanen,12
 Pokemon = JARENJacksonJunior,14
